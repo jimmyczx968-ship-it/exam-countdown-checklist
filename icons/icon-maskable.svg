@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512" role="img" aria-label="备考倒计时清单自适应图标">
+  <defs>
+    <linearGradient id="bg" x1="54" y1="30" x2="462" y2="486" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#347e64"/>
+      <stop offset="1" stop-color="#143d30"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0" cy="0" r="1" gradientTransform="translate(406 92) rotate(135) scale(230)">
+      <stop offset="0" stop-color="#f5b399" stop-opacity="0.28"/>
+      <stop offset="1" stop-color="#f5b399" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="paper" x1="151" y1="130" x2="364" y2="424" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#fffef9"/>
+      <stop offset="1" stop-color="#edf4ec"/>
+    </linearGradient>
+    <linearGradient id="header" x1="120" y1="112" x2="397" y2="210" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#f09176"/>
+      <stop offset="1" stop-color="#df6c51"/>
+    </linearGradient>
+    <clipPath id="page-clip">
+      <rect x="112" y="110" width="288" height="310" rx="62"/>
+    </clipPath>
+  </defs>
+
+  <rect width="512" height="512" fill="url(#bg)"/>
+  <rect width="512" height="512" fill="url(#glow)"/>
+  <g transform="translate(256 256) scale(0.88) translate(-256 -256)">
+    <rect x="112" y="124" width="288" height="310" rx="62" fill="#0b291f" opacity="0.22"/>
+    <rect x="112" y="110" width="288" height="310" rx="62" fill="url(#paper)"/>
+    <g clip-path="url(#page-clip)">
+      <rect x="112" y="110" width="288" height="94" fill="url(#header)"/>
+      <circle cx="361" cy="157" r="12" fill="#fff6ea" opacity="0.72"/>
+    </g>
+    <path d="M174 282 228 336 342 216" fill="none" stroke="#235c47" stroke-width="38" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="172" y="75" width="28" height="76" rx="14" fill="#fffaf0"/>
+    <rect x="312" y="75" width="28" height="76" rx="14" fill="#fffaf0"/>
+    <rect x="178" y="106" width="16" height="30" rx="8" fill="#e9785c"/>
+    <rect x="318" y="106" width="16" height="30" rx="8" fill="#e9785c"/>
+  </g>
+</svg>
